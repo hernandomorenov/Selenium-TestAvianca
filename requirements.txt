@@ -1,0 +1,12 @@
+# requirements.txt
+selenium
+pytest
+pytest-xdist  # Para ejecución en paralelo
+allure-pytest  # Para reportes Allure
+python-dotenv  # Para manejar configuraciones
+playwright  # Para DevTools Network (Alternativa más fácil a Selenium)
+SQLAlchemy  # Para base de datos SQLite
+# Otras sugerencias:
+faker  # Para datos fake de pasajeros y pagos
+requests # Para manejo de peticiones si es necesario
+logging
