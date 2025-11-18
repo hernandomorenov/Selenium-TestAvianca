@@ -1,0 +1,2 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","76800","test_case_1_one_way_booking[BOG-MED]","tests","2025-11-18","broken","2025-11-18","TestBookingFlows","test_booking","",""

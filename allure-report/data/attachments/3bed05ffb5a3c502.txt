@@ -1,0 +1,206 @@
+[32mINFO    [0m Automatizationlogger:conftest.py:33 Usando la url base: https://nuxqa4.avtest.ink/ en el entorno: nuxqa4
+[32mINFO    [0m Automatizationlogger:conftest.py:47 Iniciando el navegador: chrome
+[32mINFO    [0m Automatizationlogger:test_booking.py:21 Iniciando test_case_1_one_way_booking
+[32mINFO    [0m Automatizationlogger:base_page.py:20 Navegando a: https://nuxqa4.avtest.ink/
+[32mINFO    [0m Automatizationlogger:test_booking.py:30 Página cargada completamente
+[32mINFO    [0m Automatizationlogger:home_page.py:454 Se encontraron 10 inputs en la página:
+[32mINFO    [0m Automatizationlogger:home_page.py:466   1. id='sin id', name='latitude', placeholder='sin placeholder'
+[32mINFO    [0m Automatizationlogger:home_page.py:467      tipo='hidden', clase='sin clase', visible=False, habilitado=True
+[32mINFO    [0m Automatizationlogger:home_page.py:466   2. id='sin id', name='longitude', placeholder='sin placeholder'
+[32mINFO    [0m Automatizationlogger:home_page.py:467      tipo='hidden', clase='sin clase', visible=False, habilitado=True
+[32mINFO    [0m Automatizationlogger:home_page.py:466   3. id='sin id', name='latitude', placeholder='sin placeholder'
+[32mINFO    [0m Automatizationlogger:home_page.py:467      tipo='hidden', clase='sin clase', visible=False, habilitado=True
+[32mINFO    [0m Automatizationlogger:home_page.py:466   4. id='sin id', name='longitude', placeholder='sin placeholder'
+[32mINFO    [0m Automatizationlogger:home_page.py:467      tipo='hidden', clase='sin clase', visible=False, habilitado=True
+[32mINFO    [0m Automatizationlogger:home_page.py:466   5. id='journeytypeId_0', name='journeyTypeSelector', placeholder='sin placeholder'
+[32mINFO    [0m Automatizationlogger:home_page.py:467      tipo='radio', clase='sin clase', visible=False, habilitado=True
+[32mINFO    [0m Automatizationlogger:home_page.py:466   6. id='journeytypeId_1', name='journeyTypeSelector', placeholder='sin placeholder'
+[32mINFO    [0m Automatizationlogger:home_page.py:467      tipo='radio', clase='sin clase', visible=False, habilitado=True
+[32mINFO    [0m Automatizationlogger:home_page.py:466   7. id='departureStationInputId', name='departureStationInputId', placeholder='Origen'
+[32mINFO    [0m Automatizationlogger:home_page.py:467      tipo='text', clase='control_field_input', visible=False, habilitado=True
+[32mINFO    [0m Automatizationlogger:home_page.py:466   8. id='arrivalStationInputId', name='arrivalStationInputId', placeholder='Hacia'
+[32mINFO    [0m Automatizationlogger:home_page.py:467      tipo='text', clase='control_field_input', visible=True, habilitado=True
+[32mINFO    [0m Automatizationlogger:home_page.py:466   9. id='departureInputDatePickerId', name='departureInputDatePickerId', placeholder='Ida'
+[32mINFO    [0m Automatizationlogger:home_page.py:467      tipo='text', clase='ui-input has-value ng-untouched ng-pristine ng-valid', visible=True, habilitado=True
+[32mINFO    [0m Automatizationlogger:home_page.py:466   10. id='arrivalInputDatePickerId', name='arrivalInputDatePickerId', placeholder='Vuelta'
+[32mINFO    [0m Automatizationlogger:home_page.py:467      tipo='text', clase='ui-input has-value ng-untouched ng-pristine ng-valid', visible=True, habilitado=True
+[32mINFO    [0m Automatizationlogger:home_page.py:133 Intentando seleccionar idioma: English
+[32mINFO    [0m Automatizationlogger:home_page.py:139 Buscando dropdown de idioma...
+[32mINFO    [0m Automatizationlogger:home_page.py:153 Probando selector dropdown: ('xpath', "//button[@id='languageListTriggerId_55212']")
+[33mWARNING [0m Automatizationlogger:home_page.py:165 Selector dropdown ('xpath', "//button[@id='languageListTriggerId_55212']") falló: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//button[@id='languageListTriggerId_55212']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6eb98a235
+	0x7ff6eb6e2650
+	0x7ff6eb4716dd
+	0x7ff6eb4ca27e
+	0x7ff6eb4ca58c
+	0x7ff6eb51ed77
+	0x7ff6eb51baba
+	0x7ff6eb4bb0ed
+	0x7ff6eb4bbf63
+	0x7ff6eb9b5d60
+	0x7ff6eb9afe8a
+	0x7ff6eb9d1005
+	0x7ff6eb6fd73e
+	0x7ff6eb704e3f
+	0x7ff6eb6eb7e4
+	0x7ff6eb6eb99f
+	0x7ff6eb6d1908
+	0x7ff8efc2e8d7
+	0x7ff8f110c53c
+
+[32mINFO    [0m Automatizationlogger:home_page.py:153 Probando selector dropdown: ('xpath', "//button[contains(@class, 'dropdown_trigger') and contains(@aria-controls, 'dropdownContentId_31213')]")
+[33mWARNING [0m Automatizationlogger:home_page.py:165 Selector dropdown ('xpath', "//button[contains(@class, 'dropdown_trigger') and contains(@aria-controls, 'dropdownContentId_31213')]") falló: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//button[contains(@class, 'dropdown_trigger') and contains(@aria-controls, 'dropdownContentId_31213')]"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6eb98a235
+	0x7ff6eb6e2650
+	0x7ff6eb4716dd
+	0x7ff6eb4ca27e
+	0x7ff6eb4ca58c
+	0x7ff6eb51ed77
+	0x7ff6eb51baba
+	0x7ff6eb4bb0ed
+	0x7ff6eb4bbf63
+	0x7ff6eb9b5d60
+	0x7ff6eb9afe8a
+	0x7ff6eb9d1005
+	0x7ff6eb6fd73e
+	0x7ff6eb704e3f
+	0x7ff6eb6eb7e4
+	0x7ff6eb6eb99f
+	0x7ff6eb6d1908
+	0x7ff8efc2e8d7
+	0x7ff8f110c53c
+
+[32mINFO    [0m Automatizationlogger:home_page.py:153 Probando selector dropdown: ('xpath', "//button[contains(@class, 'dropdown_trigger') and contains(., 'English')]")
+[33mWARNING [0m Automatizationlogger:home_page.py:165 Selector dropdown ('xpath', "//button[contains(@class, 'dropdown_trigger') and contains(., 'English')]") falló: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//button[contains(@class, 'dropdown_trigger') and contains(., 'English')]"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6eb98a235
+	0x7ff6eb6e2650
+	0x7ff6eb4716dd
+	0x7ff6eb4ca27e
+	0x7ff6eb4ca58c
+	0x7ff6eb51ed77
+	0x7ff6eb51baba
+	0x7ff6eb4bb0ed
+	0x7ff6eb4bbf63
+	0x7ff6eb9b5d60
+	0x7ff6eb9afe8a
+	0x7ff6eb9d1005
+	0x7ff6eb6fd73e
+	0x7ff6eb704e3f
+	0x7ff6eb6eb7e4
+	0x7ff6eb6eb99f
+	0x7ff6eb6d1908
+	0x7ff8efc2e8d7
+	0x7ff8f110c53c
+
+[32mINFO    [0m Automatizationlogger:home_page.py:153 Probando selector dropdown: ('xpath', '//the-language-selector//button')
+[33mWARNING [0m Automatizationlogger:home_page.py:165 Selector dropdown ('xpath', '//the-language-selector//button') falló: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//the-language-selector//button"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6eb98a235
+	0x7ff6eb6e2650
+	0x7ff6eb4716dd
+	0x7ff6eb4ca27e
+	0x7ff6eb4ca58c
+	0x7ff6eb51ed77
+	0x7ff6eb51baba
+	0x7ff6eb4bb0ed
+	0x7ff6eb4bbf63
+	0x7ff6eb9b5d60
+	0x7ff6eb9afe8a
+	0x7ff6eb9d1005
+	0x7ff6eb6fd73e
+	0x7ff6eb704e3f
+	0x7ff6eb6eb7e4
+	0x7ff6eb6eb99f
+	0x7ff6eb6d1908
+	0x7ff8efc2e8d7
+	0x7ff8f110c53c
+
+[32mINFO    [0m Automatizationlogger:home_page.py:153 Probando selector dropdown: ('xpath', "//div[contains(@class, 'language-selector')]//button")
+[32mINFO    [0m Automatizationlogger:home_page.py:156 ✅ Dropdown encontrado con: ('xpath', "//div[contains(@class, 'language-selector')]//button")
+[32mINFO    [0m Automatizationlogger:home_page.py:162 ✅ Dropdown de idioma clickeado exitosamente
+[32mINFO    [0m Automatizationlogger:home_page.py:172 Esperando que el dropdown se expanda...
+[32mINFO    [0m Automatizationlogger:home_page.py:177 Buscando opción English en el dropdown...
+[32mINFO    [0m Automatizationlogger:home_page.py:193 Probando selector English: ('xpath', "//div[@id='dropdownContentId_31213']//*[contains(text(), 'English')]")
+[32mINFO    [0m Automatizationlogger:home_page.py:193 Probando selector English: ('xpath', "//options-list[@id='languageListOptionsListId_2568']//*[contains(text(), 'English')]")
+[32mINFO    [0m Automatizationlogger:home_page.py:193 Probando selector English: ('xpath', "//div[contains(@class, 'dropdown_content')]//*[contains(text(), 'English')]")
+[32mINFO    [0m Automatizationlogger:home_page.py:197 ✅ English encontrado con selector: ('xpath', "//div[contains(@class, 'dropdown_content')]//*[contains(text(), 'English')]")
+[32mINFO    [0m Automatizationlogger:home_page.py:198 Texto del elemento: 'English'
+[32mINFO    [0m Automatizationlogger:home_page.py:206 ✅ CLICK EN ENGLISH REALIZADO EXITOSAMENTE
+[32mINFO    [0m Automatizationlogger:home_page.py:234 Esperando que la página se actualice con el nuevo idioma...
+[32mINFO    [0m Automatizationlogger:home_page.py:237 ✅ Idioma cambiado exitosamente a: English
+[32mINFO    [0m Automatizationlogger:home_page.py:244 ✅ Confirmado: La página está en inglés (verificación por URL/contenido)
+[32mINFO    [0m Automatizationlogger:home_page.py:51 Seleccionando tipo de viaje: One-way
+[32mINFO    [0m Automatizationlogger:home_page.py:58 Captura de pantalla tomada: debug_before_trip_type_selection.png
+[32mINFO    [0m Automatizationlogger:home_page.py:92 Probando selector: ('xpath', "//*[contains(text(), 'One way')]")
+[32mINFO    [0m Automatizationlogger:home_page.py:94 Elemento encontrado con selector: ('xpath', "//*[contains(text(), 'One way')]")
+[32mINFO    [0m Automatizationlogger:base_page.py:41 Click en el elemento: xpath - //*[contains(text(), 'One way')]
+[32mINFO    [0m Automatizationlogger:home_page.py:122 Tipo de viaje One-way seleccionado exitosamente
+[32mINFO    [0m Automatizationlogger:home_page.py:259 Configurando ruta: BOG -> MED
+[32mINFO    [0m Automatizationlogger:home_page.py:265 Buscando campo de origen...
+[32mINFO    [0m Automatizationlogger:home_page.py:284 Probando selector origen: ('id', 'departmentStationInputId')
+[33mWARNING [0m Automatizationlogger:home_page.py:291 Selector origen ('id', 'departmentStationInputId') falló: Message: no such element: Unable to locate element: {"method":"css selector","selector":"[id="departmentStationInputId"]"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6eb98a235
+	0x7ff6eb6e2650
+	0x7ff6eb4716dd
+	0x7ff6eb4ca27e
+	0x7ff6eb4ca58c
+	0x7ff6eb51ed77
+	0x7ff6eb51baba
+	0x7ff6eb4bb0ed
+	0x7ff6eb4bbf63
+	0x7ff6eb9b5d60
+	0x7ff6eb9afe8a
+	0x7ff6eb9d1005
+	0x7ff6eb6fd73e
+	0x7ff6eb704e3f
+	0x7ff6eb6eb7e4
+	0x7ff6eb6eb99f
+	0x7ff6eb6d1908
+	0x7ff8efc2e8d7
+	0x7ff8f110c53c
+
+[32mINFO    [0m Automatizationlogger:home_page.py:284 Probando selector origen: ('xpath', "//input[@placeholder='Origin']")
+[32mINFO    [0m Automatizationlogger:home_page.py:284 Probando selector origen: ('xpath', "//input[contains(@class, 'control_field_input') and @placeholder='Origin']")
+[32mINFO    [0m Automatizationlogger:home_page.py:284 Probando selector origen: ('xpath', "//input[@name='departmentStationInputId']")
+[33mWARNING [0m Automatizationlogger:home_page.py:291 Selector origen ('xpath', "//input[@name='departmentStationInputId']") falló: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@name='departmentStationInputId']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6eb98a235
+	0x7ff6eb6e2650
+	0x7ff6eb4716dd
+	0x7ff6eb4ca27e
+	0x7ff6eb4ca58c
+	0x7ff6eb51ed77
+	0x7ff6eb51baba
+	0x7ff6eb4bb0ed
+	0x7ff6eb4bbf63
+	0x7ff6eb9b5d60
+	0x7ff6eb9afe8a
+	0x7ff6eb9d1005
+	0x7ff6eb6fd73e
+	0x7ff6eb704e3f
+	0x7ff6eb6eb7e4
+	0x7ff6eb6eb99f
+	0x7ff6eb6d1908
+	0x7ff8efc2e8d7
+	0x7ff8f110c53c
+
+[32mINFO    [0m Automatizationlogger:home_page.py:284 Probando selector origen: ('xpath', "//input[contains(@aria-label, 'Focus will move to the next field')]")
+[32mINFO    [0m Automatizationlogger:home_page.py:284 Probando selector origen: ('xpath', "//input[contains(@id, 'origin') or contains(@name, 'origin') or contains(@placeholder, 'Origin')]")
+[1m[31mERROR   [0m Automatizationlogger:home_page.py:406 ❌ Error seleccionando ruta BOG-MED: No se pudo encontrar el campo de origen
+[32mINFO    [0m Automatizationlogger:conftest.py:81 Cerrando el navegador.

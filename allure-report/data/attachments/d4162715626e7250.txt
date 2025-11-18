@@ -1,0 +1,4 @@
+[32mINFO    [0m Automatizationlogger:conftest.py:33 Usando la url base: https://nuxqa4.avtest.ink/ en el entorno: nuxqa4
+[32mINFO    [0m Automatizationlogger:conftest.py:47 Iniciando el navegador: chrome
+[32mINFO    [0m Automatizationlogger:test_booking.py:21 Iniciando test_case_1_one_way_booking
+[32mINFO    [0m Automatizationlogger:conftest.py:81 Cerrando el navegador.

@@ -1,0 +1,20 @@
+2025-11-15 23:24:52 - INFO - Automatizationlogger - (conftest.py:33) -Usando la url base: https://nuxqa4.avtest.ink/ en el entorno: nuxqa4
+2025-11-15 23:24:52 - INFO - Automatizationlogger - (conftest.py:47) -Iniciando el navegador: chrome 
+2025-11-15 23:24:53 - INFO - Automatizationlogger - (test_booking.py:21) -Iniciando test_case_1_one_way_booking
+2025-11-15 23:24:53 - INFO - Automatizationlogger - (base_page.py:20) -Navegando a: https://nuxqa4.avtest.ink/
+2025-11-15 23:25:01 - INFO - Automatizationlogger - (home_page.py:133) -Intentando seleccionar idioma: English
+2025-11-15 23:25:22 - INFO - Automatizationlogger - (base_page.py:41) -Click en el elemento: xpath - //div[contains(@class, 'language')]//button
+2025-11-15 23:25:22 - INFO - Automatizationlogger - (home_page.py:152) -Dropdown encontrado con: ('xpath', "//div[contains(@class, 'language')]//button")
+2025-11-15 23:25:29 - INFO - Automatizationlogger - (base_page.py:41) -Click en el elemento: xpath - //*[contains(text(), 'English')]
+2025-11-15 23:25:29 - INFO - Automatizationlogger - (home_page.py:189) -Idioma English seleccionado
+2025-11-15 23:25:34 - INFO - Automatizationlogger - (home_page.py:200) -Idioma cambiado exitosamente a: English
+2025-11-15 23:25:34 - INFO - Automatizationlogger - (home_page.py:51) -Seleccionando tipo de viaje: One-way
+2025-11-15 23:25:37 - INFO - Automatizationlogger - (home_page.py:58) -Captura de pantalla tomada: debug_before_trip_type_selection.png
+2025-11-15 23:25:37 - INFO - Automatizationlogger - (home_page.py:92) -Probando selector: ('xpath', "//*[contains(text(), 'One way')]")
+2025-11-15 23:25:37 - INFO - Automatizationlogger - (home_page.py:94) -Elemento encontrado con selector: ('xpath', "//*[contains(text(), 'One way')]")
+2025-11-15 23:25:38 - INFO - Automatizationlogger - (base_page.py:41) -Click en el elemento: xpath - //*[contains(text(), 'One way')]
+2025-11-15 23:25:40 - INFO - Automatizationlogger - (home_page.py:122) -Tipo de viaje One-way seleccionado exitosamente
+2025-11-15 23:26:00 - ERROR - Automatizationlogger - (base_page.py:31) -Elemento no encontrado: id - origin
+2025-11-15 23:26:00 - ERROR - Automatizationlogger - (home_page.py:222) -Error seleccionando ruta BOG-MED: Message: Elemento no encontrado despues de esperar 20.0 segundos: id - origin; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+
+2025-11-15 23:26:01 - INFO - Automatizationlogger - (conftest.py:81) -Cerrando el navegador.

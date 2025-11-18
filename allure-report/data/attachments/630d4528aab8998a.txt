@@ -1,0 +1,2 @@
+2025-11-15 21:28:14 - INFO - Automatizationlogger - (conftest.py:33) -Usando la url base: https://nuxqa4.avtest.ink/ en el entorno: nuxqa4
+2025-11-15 21:28:14 - INFO - Automatizationlogger - (conftest.py:47) -Iniciando el navegador: chrome 

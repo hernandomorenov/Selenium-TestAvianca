@@ -1,0 +1,6 @@
+2025-11-15 22:03:44 - INFO - Automatizationlogger - (conftest.py:33) -Usando la url base: https://nuxqa4.avtest.ink/ en el entorno: nuxqa4
+2025-11-15 22:03:44 - INFO - Automatizationlogger - (conftest.py:47) -Iniciando el navegador: chrome 
+2025-11-15 22:03:45 - INFO - Automatizationlogger - (test_booking.py:21) -Iniciando test_case_1_one_way_booking
+2025-11-15 22:03:45 - INFO - Automatizationlogger - (base_page.py:20) -Navegando a: https://nuxqa4.avtest.ink/
+2025-11-15 22:04:12 - INFO - Automatizationlogger - (base_page.py:41) -Click en el elemento: xpath - //div[@class='language-selector']//button[@role='combobox']
+2025-11-15 22:04:33 - INFO - Automatizationlogger - (conftest.py:81) -Cerrando el navegador.

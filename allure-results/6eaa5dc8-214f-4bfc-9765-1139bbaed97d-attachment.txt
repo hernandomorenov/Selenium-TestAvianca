@@ -1,0 +1,154 @@
+2025-11-18 07:33:54 - INFO - Automatizationlogger - (conftest.py:33) -Usando la url base: https://nuxqa4.avtest.ink/ en el entorno: nuxqa4
+2025-11-18 07:33:54 - INFO - Automatizationlogger - (conftest.py:47) -Iniciando el navegador: chrome 
+2025-11-18 07:34:04 - INFO - Automatizationlogger - (test_booking.py:21) -Iniciando test_case_1_one_way_booking
+2025-11-18 07:34:04 - INFO - Automatizationlogger - (base_page.py:20) -Navegando a: https://nuxqa4.avtest.ink/
+2025-11-18 07:34:12 - INFO - Automatizationlogger - (test_booking.py:30) -Página cargada completamente
+2025-11-18 07:34:13 - INFO - Automatizationlogger - (home_page.py:392) -Se encontraron 10 inputs en la página:
+2025-11-18 07:34:13 - INFO - Automatizationlogger - (home_page.py:404) -  1. id='sin id', name='latitude', placeholder='sin placeholder'
+2025-11-18 07:34:13 - INFO - Automatizationlogger - (home_page.py:405) -     tipo='hidden', clase='sin clase', visible=False, habilitado=True
+2025-11-18 07:34:13 - INFO - Automatizationlogger - (home_page.py:404) -  2. id='sin id', name='longitude', placeholder='sin placeholder'
+2025-11-18 07:34:13 - INFO - Automatizationlogger - (home_page.py:405) -     tipo='hidden', clase='sin clase', visible=False, habilitado=True
+2025-11-18 07:34:13 - INFO - Automatizationlogger - (home_page.py:404) -  3. id='sin id', name='latitude', placeholder='sin placeholder'
+2025-11-18 07:34:13 - INFO - Automatizationlogger - (home_page.py:405) -     tipo='hidden', clase='sin clase', visible=False, habilitado=True
+2025-11-18 07:34:13 - INFO - Automatizationlogger - (home_page.py:404) -  4. id='sin id', name='longitude', placeholder='sin placeholder'
+2025-11-18 07:34:13 - INFO - Automatizationlogger - (home_page.py:405) -     tipo='hidden', clase='sin clase', visible=False, habilitado=True
+2025-11-18 07:34:13 - INFO - Automatizationlogger - (home_page.py:404) -  5. id='journeytypeId_0', name='journeyTypeSelector', placeholder='sin placeholder'
+2025-11-18 07:34:13 - INFO - Automatizationlogger - (home_page.py:405) -     tipo='radio', clase='sin clase', visible=False, habilitado=True
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:404) -  6. id='journeytypeId_1', name='journeyTypeSelector', placeholder='sin placeholder'
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:405) -     tipo='radio', clase='sin clase', visible=False, habilitado=True
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:404) -  7. id='departureStationInputId', name='departureStationInputId', placeholder='Origen'
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:405) -     tipo='text', clase='control_field_input', visible=False, habilitado=True
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:404) -  8. id='arrivalStationInputId', name='arrivalStationInputId', placeholder='Hacia'
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:405) -     tipo='text', clase='control_field_input', visible=True, habilitado=True
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:404) -  9. id='departureInputDatePickerId', name='departureInputDatePickerId', placeholder='Ida'
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:405) -     tipo='text', clase='ui-input has-value ng-untouched ng-pristine ng-valid', visible=True, habilitado=True
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:404) -  10. id='arrivalInputDatePickerId', name='arrivalInputDatePickerId', placeholder='Vuelta'
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:405) -     tipo='text', clase='ui-input has-value ng-untouched ng-pristine ng-valid', visible=True, habilitado=True
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:128) -Intentando seleccionar idioma: English
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:134) -Buscando dropdown de idioma...
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:148) -Probando selector dropdown: ('xpath', "//button[@id='languageListTriggerId_55212']")
+2025-11-18 07:34:14 - WARNING - Automatizationlogger - (home_page.py:160) -Selector dropdown ('xpath', "//button[@id='languageListTriggerId_55212']") falló: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//button[@id='languageListTriggerId_55212']"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6b9d5a235
+	0x7ff6b9ab2630
+	0x7ff6b98416dd
+	0x7ff6b989a27e
+	0x7ff6b989a58c
+	0x7ff6b98eed77
+	0x7ff6b98ebaba
+	0x7ff6b988b0ed
+	0x7ff6b988bf63
+	0x7ff6b9d85d60
+	0x7ff6b9d7fe8a
+	0x7ff6b9da1005
+	0x7ff6b9acd71e
+	0x7ff6b9ad4e1f
+	0x7ff6b9abb7c4
+	0x7ff6b9abb97f
+	0x7ff6b9aa18e8
+	0x7ff8efc2e8d7
+	0x7ff8f110c53c
+
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:148) -Probando selector dropdown: ('xpath', "//button[contains(@class, 'dropdown_trigger') and contains(@aria-controls, 'dropdownContentId_31213')]")
+2025-11-18 07:34:14 - WARNING - Automatizationlogger - (home_page.py:160) -Selector dropdown ('xpath', "//button[contains(@class, 'dropdown_trigger') and contains(@aria-controls, 'dropdownContentId_31213')]") falló: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//button[contains(@class, 'dropdown_trigger') and contains(@aria-controls, 'dropdownContentId_31213')]"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6b9d5a235
+	0x7ff6b9ab2630
+	0x7ff6b98416dd
+	0x7ff6b989a27e
+	0x7ff6b989a58c
+	0x7ff6b98eed77
+	0x7ff6b98ebaba
+	0x7ff6b988b0ed
+	0x7ff6b988bf63
+	0x7ff6b9d85d60
+	0x7ff6b9d7fe8a
+	0x7ff6b9da1005
+	0x7ff6b9acd71e
+	0x7ff6b9ad4e1f
+	0x7ff6b9abb7c4
+	0x7ff6b9abb97f
+	0x7ff6b9aa18e8
+	0x7ff8efc2e8d7
+	0x7ff8f110c53c
+
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:148) -Probando selector dropdown: ('xpath', "//button[contains(@class, 'dropdown_trigger') and contains(., 'English')]")
+2025-11-18 07:34:14 - WARNING - Automatizationlogger - (home_page.py:160) -Selector dropdown ('xpath', "//button[contains(@class, 'dropdown_trigger') and contains(., 'English')]") falló: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//button[contains(@class, 'dropdown_trigger') and contains(., 'English')]"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6b9d5a235
+	0x7ff6b9ab2630
+	0x7ff6b98416dd
+	0x7ff6b989a27e
+	0x7ff6b989a58c
+	0x7ff6b98eed77
+	0x7ff6b98ebaba
+	0x7ff6b988b0ed
+	0x7ff6b988bf63
+	0x7ff6b9d85d60
+	0x7ff6b9d7fe8a
+	0x7ff6b9da1005
+	0x7ff6b9acd71e
+	0x7ff6b9ad4e1f
+	0x7ff6b9abb7c4
+	0x7ff6b9abb97f
+	0x7ff6b9aa18e8
+	0x7ff8efc2e8d7
+	0x7ff8f110c53c
+
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:148) -Probando selector dropdown: ('xpath', '//the-language-selector//button')
+2025-11-18 07:34:14 - WARNING - Automatizationlogger - (home_page.py:160) -Selector dropdown ('xpath', '//the-language-selector//button') falló: Message: no such element: Unable to locate element: {"method":"xpath","selector":"//the-language-selector//button"}
+  (Session info: chrome=142.0.7444.163); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6b9d5a235
+	0x7ff6b9ab2630
+	0x7ff6b98416dd
+	0x7ff6b989a27e
+	0x7ff6b989a58c
+	0x7ff6b98eed77
+	0x7ff6b98ebaba
+	0x7ff6b988b0ed
+	0x7ff6b988bf63
+	0x7ff6b9d85d60
+	0x7ff6b9d7fe8a
+	0x7ff6b9da1005
+	0x7ff6b9acd71e
+	0x7ff6b9ad4e1f
+	0x7ff6b9abb7c4
+	0x7ff6b9abb97f
+	0x7ff6b9aa18e8
+	0x7ff8efc2e8d7
+	0x7ff8f110c53c
+
+2025-11-18 07:34:14 - INFO - Automatizationlogger - (home_page.py:148) -Probando selector dropdown: ('xpath', "//div[contains(@class, 'language-selector')]//button")
+2025-11-18 07:34:15 - INFO - Automatizationlogger - (home_page.py:151) -✅ Dropdown encontrado con: ('xpath', "//div[contains(@class, 'language-selector')]//button")
+2025-11-18 07:34:16 - INFO - Automatizationlogger - (home_page.py:157) -✅ Dropdown de idioma clickeado exitosamente
+2025-11-18 07:34:16 - INFO - Automatizationlogger - (home_page.py:167) -Esperando que el dropdown se expanda...
+2025-11-18 07:34:19 - INFO - Automatizationlogger - (home_page.py:172) -Buscando opción English en el dropdown...
+2025-11-18 07:34:19 - INFO - Automatizationlogger - (home_page.py:188) -Probando selector English: ('xpath', "//div[@id='dropdownContentId_31213']//*[contains(text(), 'English')]")
+2025-11-18 07:34:19 - INFO - Automatizationlogger - (home_page.py:188) -Probando selector English: ('xpath', "//options-list[@id='languageListOptionsListId_2568']//*[contains(text(), 'English')]")
+2025-11-18 07:34:19 - INFO - Automatizationlogger - (home_page.py:188) -Probando selector English: ('xpath', "//div[contains(@class, 'dropdown_content')]//*[contains(text(), 'English')]")
+2025-11-18 07:34:19 - INFO - Automatizationlogger - (home_page.py:192) -✅ English encontrado con selector: ('xpath', "//div[contains(@class, 'dropdown_content')]//*[contains(text(), 'English')]")
+2025-11-18 07:34:19 - INFO - Automatizationlogger - (home_page.py:193) -Texto del elemento: 'English'
+2025-11-18 07:34:25 - INFO - Automatizationlogger - (home_page.py:201) -✅ CLICK EN ENGLISH REALIZADO EXITOSAMENTE
+2025-11-18 07:34:25 - INFO - Automatizationlogger - (home_page.py:229) -Esperando que la página se actualice con el nuevo idioma...
+2025-11-18 07:34:31 - INFO - Automatizationlogger - (home_page.py:232) -✅ Idioma cambiado exitosamente a: English
+2025-11-18 07:34:31 - INFO - Automatizationlogger - (home_page.py:239) -✅ Confirmado: La página está en inglés (verificación por URL/contenido)
+2025-11-18 07:34:31 - INFO - Automatizationlogger - (home_page.py:58) -Seleccionando tipo de viaje: One-way
+2025-11-18 07:34:35 - INFO - Automatizationlogger - (home_page.py:65) -Captura de pantalla tomada: debug_before_trip_type_selection.png
+2025-11-18 07:34:35 - INFO - Automatizationlogger - (home_page.py:87) -Probando selector: ('xpath', "//input[@id='journeytypedd_1']")
+2025-11-18 07:34:55 - INFO - Automatizationlogger - (home_page.py:87) -Probando selector: ('xpath', "//label[@for='journeytypedd_1']")
+2025-11-18 07:35:15 - INFO - Automatizationlogger - (home_page.py:87) -Probando selector: ('xpath', "//*[contains(text(), 'One way')]")
+2025-11-18 07:35:15 - INFO - Automatizationlogger - (home_page.py:89) -Elemento encontrado con selector: ('xpath', "//*[contains(text(), 'One way')]")
+2025-11-18 07:35:16 - INFO - Automatizationlogger - (base_page.py:41) -Click en el elemento: xpath - //*[contains(text(), 'One way')]
+2025-11-18 07:35:18 - INFO - Automatizationlogger - (home_page.py:117) -Tipo de viaje One-way seleccionado exitosamente
+2025-11-18 07:35:18 - INFO - Automatizationlogger - (home_page.py:254) -Configurando ruta: BOG -> MED
+2025-11-18 07:35:28 - ERROR - Automatizationlogger - (home_page.py:282) -Error seleccionando ruta: Message: 
+
+2025-11-18 07:35:30 - INFO - Automatizationlogger - (conftest.py:81) -Cerrando el navegador.

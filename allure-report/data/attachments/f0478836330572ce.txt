@@ -1,0 +1,29 @@
+2025-11-15 23:41:23 - INFO - Automatizationlogger - (conftest.py:33) -Usando la url base: https://nuxqa4.avtest.ink/ en el entorno: nuxqa4
+2025-11-15 23:41:23 - INFO - Automatizationlogger - (conftest.py:47) -Iniciando el navegador: chrome 
+2025-11-15 23:41:28 - INFO - Automatizationlogger - (test_booking.py:21) -Iniciando test_case_1_one_way_booking
+2025-11-15 23:41:28 - INFO - Automatizationlogger - (base_page.py:20) -Navegando a: https://nuxqa4.avtest.ink/
+2025-11-15 23:41:51 - INFO - Automatizationlogger - (test_booking.py:30) -Página cargada completamente
+2025-11-15 23:41:51 - INFO - Automatizationlogger - (home_page.py:133) -Intentando seleccionar idioma: English
+2025-11-15 23:41:51 - INFO - Automatizationlogger - (home_page.py:138) -Buscando dropdown de idioma...
+2025-11-15 23:42:12 - INFO - Automatizationlogger - (home_page.py:152) -Encontrado dropdown con selector: ('xpath', "//div[contains(@class, 'language')]//button")
+2025-11-15 23:42:12 - INFO - Automatizationlogger - (home_page.py:158) -Dropdown de idioma clickeado exitosamente
+2025-11-15 23:42:15 - INFO - Automatizationlogger - (home_page.py:182) -Dropdown de idioma abierto - captura tomada
+2025-11-15 23:42:15 - INFO - Automatizationlogger - (home_page.py:185) -Buscando opción English...
+2025-11-15 23:42:15 - INFO - Automatizationlogger - (home_page.py:201) -English encontrado con selector: ('xpath', "//a[contains(@href, 'en') or contains(@href, 'EN')]")
+2025-11-15 23:42:16 - INFO - Automatizationlogger - (home_page.py:206) -✅ CLICK EN ENGLISH REALIZADO EXITOSAMENTE
+2025-11-15 23:42:16 - INFO - Automatizationlogger - (home_page.py:218) -Esperando que la página se actualice con el nuevo idioma...
+2025-11-15 23:42:21 - INFO - Automatizationlogger - (home_page.py:221) -✅ Idioma cambiado exitosamente a: English
+2025-11-15 23:42:21 - WARNING - Automatizationlogger - (home_page.py:228) -No se detectó texto en inglés en la página después del cambio
+2025-11-15 23:42:21 - INFO - Automatizationlogger - (home_page.py:51) -Seleccionando tipo de viaje: One-way
+2025-11-15 23:42:24 - INFO - Automatizationlogger - (home_page.py:58) -Captura de pantalla tomada: debug_before_trip_type_selection.png
+2025-11-15 23:42:24 - INFO - Automatizationlogger - (home_page.py:92) -Probando selector: ('xpath', "//*[contains(text(), 'One way')]")
+2025-11-15 23:42:45 - INFO - Automatizationlogger - (home_page.py:92) -Probando selector: ('xpath', "//label[contains(., 'One way')]")
+2025-11-15 23:43:05 - INFO - Automatizationlogger - (home_page.py:92) -Probando selector: ('xpath', "//input[@type='radio' and contains(@id, 'one')]")
+2025-11-15 23:43:25 - INFO - Automatizationlogger - (home_page.py:92) -Probando selector: ('xpath', "//input[@type='radio' and contains(@value, 'one')]")
+2025-11-15 23:43:46 - INFO - Automatizationlogger - (home_page.py:92) -Probando selector: ('xpath', "//input[@id='journeytypedd_1']")
+2025-11-15 23:44:06 - INFO - Automatizationlogger - (home_page.py:92) -Probando selector: ('xpath', "//label[@for='journeytypedd_1']")
+2025-11-15 23:44:26 - INFO - Automatizationlogger - (home_page.py:92) -Probando selector: ('xpath', "//div[contains(@class, 'journey-type')]//*[contains(text(), 'One way')]")
+2025-11-15 23:44:47 - INFO - Automatizationlogger - (home_page.py:92) -Probando selector: ('xpath', "//div[contains(@class, 'radio')]//*[contains(text(), 'One way')]")
+2025-11-15 23:45:07 - INFO - Automatizationlogger - (home_page.py:105) -Encontrados 2 radio buttons en la página
+2025-11-15 23:45:07 - ERROR - Automatizationlogger - (home_page.py:125) -Error seleccionando tipo de viaje One-way: No se pudo encontrar el elemento para tipo de viaje: One-way
+2025-11-15 23:45:07 - INFO - Automatizationlogger - (conftest.py:81) -Cerrando el navegador.
